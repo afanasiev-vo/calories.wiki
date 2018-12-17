@@ -10,3 +10,4 @@
 * `php artisan key:generate`
 * `php artisane migrate`
 * `php artisan db:seed`
+* `php artisan storage:link`

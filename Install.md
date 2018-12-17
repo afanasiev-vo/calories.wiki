@@ -1,4 +1,8 @@
 # Required
+* php 7.2
+* node v10.11.0
+* yarn 1.12.3
+* PostgreSQL 10.5 
 
 # Install
 * `git clone https://github.com/afanasiev-vo/calories.git`
